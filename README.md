@@ -1,6 +1,6 @@
 This is a [Next.js](https://nextjs.org) and Cloudflare project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-PENDING: Merging / Extending HA NETWORK and Blank to create my portfolio website 
+PENDING: Merging / Extending HA NETWORK and Blank to create my portfolio website and replicating it’s architecture with Cloudflare, Bash and Terraform
 
 ## Getting Started
 
